@@ -62,3 +62,8 @@ Update: HUE marked Available now and Amazon link added: B0HDH2FQ9H.
 - Existing Cloudflare Workers residuum-tone-preorder and residuum-mobile-cover-css apply production preorder labels and mobile CSS separately. Preserve those routes and the origin Worker code; this folder alone is not the full Worker configuration.
 - Historical cover variants retained in Git; the verified 64-file deployable ZIP excludes them and this README.
 - Deployable: residuum-press-deploy-series-20261230.zip; SHA-256 1022fd5de981ad729b77df51b8b1ff26415a12b9208cabba698202905034c580
+
+
+### Evergreen catalog — 2026-12-30
+
+All 18 book pages use permanent View on Amazon links. TINT: B0HYGJKTV4. The SHADE → HUE → TONE → TINT shelf remains in reading order. Amazon supplies live availability, formats and pricing. The static catalog makes no release-status claims; older release-status overlays must be retired. Mobile cover styling is retained. This supersedes earlier status-overlay instructions.
