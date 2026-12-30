@@ -55,3 +55,10 @@ V10 UPDATE
 Update: Added HUE catalog card, supplied cover, and dedicated forthcoming book page. Purchase link intentionally omitted for later addition.
 
 Update: HUE marked Available now and Amazon link added: B0HDH2FQ9H.
+
+2026-12-30 SERIES SHELF — ORIGIN ASSET SYNC
+- Website assets synchronized to verified 18-title Cloudflare origin package.
+- SHADE, HUE, TONE and TINT have their own ordered shelf and Series navigation link.
+- Existing Cloudflare Workers residuum-tone-preorder and residuum-mobile-cover-css apply production preorder labels and mobile CSS separately. Preserve those routes and the origin Worker code; this folder alone is not the full Worker configuration.
+- Historical cover variants retained in Git; the verified 64-file deployable ZIP excludes them and this README.
+- Deployable: residuum-press-deploy-series-20261230.zip; SHA-256 1022fd5de981ad729b77df51b8b1ff26415a12b9208cabba698202905034c580

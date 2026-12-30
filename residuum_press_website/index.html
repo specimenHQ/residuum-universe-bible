@@ -7,12 +7,12 @@
 <meta content="Residuum Press publishes literary fiction, books, and connected literary projects." name="description"/>
 <title>Residuum Press | Literary Press</title>
 <link href="https://residuumpress.com/" rel="canonical"/>
-<link href="styles.css?v=covers-only-20260720" rel="stylesheet"/>
+<link href="styles.css?v=20260924-tone-tint" rel="stylesheet"/>
 <link href="favicon.ico" rel="icon" sizes="any"/>
 <link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<meta content="#eee7d9" name="theme-color"/>
+<meta content="#f4f3f0" name="theme-color"/>
 <link href="site.webmanifest" rel="manifest"/>
 <script type="application/ld+json">
 {
@@ -47,14 +47,16 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#top">Skip to content</a>
 <header class="site-header">
 <a aria-label="Residuum Press home" class="brand" href="#top">
-<span class="brand-mark"><img alt="" aria-hidden="true" src="assets/rp-monogram-transparent-v2.png?v=exact-logo-20260720"/></span>
+<span class="brand-mark"><img alt="" aria-hidden="true" src="assets/rp-monogram-transparent-v2.png?v=20260826k"/></span>
 <span><strong>Residuum Press</strong></span>
 </a>
 <button aria-controls="site-nav" aria-expanded="false" class="menu-button">Menu</button>
 <nav id="site-nav">
 <a href="#books">Books</a>
+<a href="#shade-series">Series</a>
 <a href="#universe">Universe</a>
 <a href="#about">About</a>
 <a href="#archive">Archive</a>
@@ -64,13 +66,20 @@
 </header>
 <main id="top">
 <section class="hero hero-wordmark-only">
+<div aria-hidden="true" class="hero-slices">
+<div class="hs hs-a"></div>
+<div class="hs hs-b"></div>
+<div class="hs hs-c"></div>
+<div class="hs hs-d"></div>
+<div class="hs hs-e"></div>
+</div>
 <div class="hero-copy">
-<div aria-label="Residuum Press" class="hero-lockup">
+<div class="hero-lockup">
 <div class="hero-logo-entry">
-<img alt="RP monogram" src="assets/rp-monogram-transparent-v2.png?v=exact-logo-20260720"/>
+<img alt="" src="assets/rp-monogram-transparent-v2.png?v=20260826k"/>
 </div>
 <div class="hero-name-entry">
-<span class="hero-name">Residuum Press</span>
+<h1 class="hero-name">Residuum Press</h1>
 </div>
 </div>
 <p class="hero-text">Residuum Press publishes literary novels, civic procedurals, dystopian novellas, and connected literary projects.</p>
@@ -81,7 +90,7 @@
 </div>
 </div>
 </section>
-<section class="section intro-strip">
+<section class="section intro-strip full-bleed band-dark">
 <p>Literary fiction</p><p>Systems fiction</p><p>Civic procedural</p><p>Residuum universe</p>
 </section>
 <section class="section books-section" id="books">
@@ -95,79 +104,191 @@
 <input id="book-search" placeholder="Search titles" type="search"/>
 </label>
 </div>
-<div class="book-grid">
-<article class="book-card" data-label="available now" data-title="stratum">
-<div class="cover-wrap"><a aria-label="Read about Stratum" href="books/stratum.html"><img alt="Stratum by Wesley F. Black" src="assets/covers/stratum.png"/></a></div>
+<p class="filter-empty hidden" id="filter-empty">No titles match. <button class="text-link" id="filter-clear" type="button">Clear search →</button></p>
+<div class="shelf" data-shelf="shade-series" id="shade-series" aria-labelledby="shade-series-heading">
+<div class="shelf-heading-row">
+<h3 class="shelf-title" id="shade-series-heading">SHADE · HUE · TONE · TINT</h3>
+<div class="shelf-nav" data-shelf-nav="shade-series">
+<button aria-label="Scroll the four-book series left" data-dir="-1" type="button">←</button>
+<button aria-label="Scroll the four-book series right" data-dir="1" type="button">→</button>
+</div>
+</div>
+<p class="series-reading-order">Four novels by Wesley F. Black, in reading order.</p>
+<div class="shelf-row" data-shelf-row="shade-series">
+<div class="shelf-track" id="shelf-shade-series">
+<article class="book-card" data-title="shade">
+<div class="cover-wrap">
+<a aria-label="Read about Shade" href="books/shade.html"><img alt="Shade by Wesley F. Black" loading="lazy" src="assets/covers/shade-fixed.png"/></a>
+<p class="cover-hook">Jonas knows how to care for people. He does not know how to ask them to stay.</p>
+</div>
 </article>
-<article class="book-card" data-label="published" data-title="marm">
-<div class="cover-wrap"><a aria-label="Read about MARM" href="books/marm.html"><img alt="MARM by Wesley F. Black" src="assets/covers/marm.png"/></a></div>
+<article class="book-card" data-title="hue">
+<div class="cover-wrap">
+<a aria-label="Read about HUE" href="books/hue.html"><img alt="HUE by Wesley F. Black" loading="lazy" src="assets/covers/hue.jpg"/></a>
+<p class="cover-hook">Jonas moves through a shared life with Don from inside a calm, expansive interior world, where ordinary objects, plans, and absences keep accumulating meaning.</p>
+</div>
+<div class="book-copy">
+<p class="eyebrow">Available now</p>
+<h3>HUE</h3>
+</div>
 </article>
-<article class="book-card" data-label="published" data-title="shade">
-<div class="cover-wrap"><a aria-label="Read about Shade" href="books/shade.html"><img alt="Shade by Wesley F. Black" src="assets/covers/shade.jpg"/></a></div>
+<article class="book-card" data-title="tone">
+<div class="cover-wrap">
+<a aria-label="Read about Tone" href="books/tone.html"><img alt="Tone by Wesley F. Black" loading="lazy" src="assets/covers/tone.png"/></a>
+<p class="cover-hook">Coming soon</p>
+</div>
 </article>
-<article class="book-card" data-label="available now" data-title="hue">
-<div class="cover-wrap"><a aria-label="Read about HUE" href="books/hue.html"><img alt="HUE by Wesley F. Black" src="assets/covers/hue.png"/></a></div>
-<div class="book-copy"><p class="eyebrow">Available now</p><h3>HUE</h3></div>
-</article>
-<article class="book-card" data-label="residuum universe" data-title="limited edition">
-<div class="cover-wrap"><a aria-label="Read about Limited Edition" href="books/limited-edition.html"><img alt="Limited Edition by Wesley F. Black" src="assets/covers/limited-edition.jpg"/></a></div>
-</article>
-<article class="book-card" data-label="literary fiction" data-title="something else">
-<div class="cover-wrap"><a aria-label="Read about Something Else" href="books/something-else.html"><img alt="Something Else by Wesley F. Black" src="assets/covers/something-else.jpg"/></a></div>
-</article>
-<article class="book-card" data-label="residuum universe" data-title="bramble field">
-<div class="cover-wrap"><a aria-label="Read about Bramble Field" href="books/bramble-field.html"><img alt="Bramble Field by Wesley F. Black" src="assets/covers/bramble-field.jpg"/></a></div>
-</article>
-<article class="book-card" data-label="residuum universe" data-title="mirador">
-<div class="cover-wrap"><a aria-label="Read about Mirador" href="books/mirador.html"><img alt="Mirador by Wesley F. Black" src="assets/covers/mirador.png"/></a></div>
-</article>
-<article class="book-card" data-label="residuum universe" data-title="stacked">
-<div class="cover-wrap"><a aria-label="Read about Stacked" href="books/stacked.html"><img alt="Stacked by Wesley F. Black" src="assets/covers/stacked.jpg"/></a></div>
-</article>
-<article class="book-card" data-label="novella" data-title="banana code">
-<div class="cover-wrap"><a aria-label="Read about Banana Code" href="books/banana-code.html"><img alt="Banana Code by Wesley F. Black" src="assets/covers/banana-code.jpg"/></a></div>
-</article>
-<article class="book-card" data-label="novel" data-title="snippet">
-<div class="cover-wrap"><a aria-label="Read about Snippet" href="books/snippet.html"><img alt="Snippet by Wesley F. Black" src="assets/covers/snippet.png"/></a></div>
-</article>
-<article class="book-card" data-label="novella" data-title="bias">
-<div class="cover-wrap"><a aria-label="Read about Bias" href="books/bias.html"><img alt="Bias by Wesley F. Black" src="assets/covers/bias.png"/></a></div>
-</article>
-<article class="book-card" data-label="published" data-title="workds">
-<div class="cover-wrap"><a aria-label="Read about WORKDS" href="books/workds.html"><img alt="WORKDS by Wesley F. Black" src="assets/covers/workds.jpeg"/></a></div>
-</article>
-<article class="book-card" data-label="novella" data-title="bitter">
-<div class="cover-wrap"><a aria-label="Read about Bitter" href="books/bitter.html"><img alt="Bitter by Wesley F. Black" src="assets/covers/bitter.png"/></a></div>
-</article>
-<article class="book-card" data-label="novel" data-title="blind spot">
-<div class="cover-wrap"><a aria-label="Read about Blind Spot" href="books/blind-spot.html"><img alt="Blind Spot by Wesley F. Black" src="assets/covers/blind-spot.jpeg"/></a></div>
-</article>
-<article class="book-card" data-label="residuum universe" data-title="false door">
-<div class="cover-wrap"><a aria-label="Read about False Door" href="books/false-door.html"><img alt="False Door by Wesley F. Black" src="assets/covers/false-door.jpg"/></a></div>
+<article class="book-card" data-title="tint">
+<div class="cover-wrap">
+<a aria-label="Read about Tint" href="books/tint.html"><img alt="Tint by Wesley F. Black" loading="lazy" src="assets/covers/tint.png"/></a>
+<p class="cover-hook">Coming soon</p>
+</div>
 </article>
 </div>
+</div>
+</div>
+<div class="shelf" data-shelf="residuum">
+<div class="shelf-heading-row">
+<h3 class="shelf-title">The Residuum Universe</h3>
+<div class="shelf-nav" data-shelf-nav="residuum">
+<button aria-label="Scroll The Residuum Universe left" data-dir="-1" type="button">&#8592;</button>
+<button aria-label="Scroll The Residuum Universe right" data-dir="1" type="button">&#8594;</button>
+</div>
+</div>
+<div class="shelf-row" data-shelf-row="residuum">
+<div class="shelf-track" id="shelf-residuum">
+<article class="book-card" data-label="residuum universe" data-title="bramble field">
+<div class="cover-wrap">
+<a aria-label="Read about Bramble Field" href="books/bramble-field.html"><img alt="Bramble Field by Wesley F. Black" loading="lazy" src="assets/covers/bramble-field.jpg"/></a>
+<p class="cover-hook">Every line on Betty Hecter’s board is supposed to lead somewhere. Some of them refuse.</p>
+</div>
+</article>
+<article class="book-card" data-label="residuum universe" data-title="false door">
+<div class="cover-wrap">
+<a aria-label="Read about False Door" href="books/false-door.html"><img alt="False Door by Wesley F. Black" loading="lazy" src="assets/covers/false-door.jpg"/></a>
+<p class="cover-hook">Some doors are built to preserve the appearance of an exit.</p>
+</div>
+</article>
+<article class="book-card" data-label="residuum universe" data-title="stacked">
+<div class="cover-wrap">
+<a aria-label="Read about Stacked" href="books/stacked.html"><img alt="Stacked by Wesley F. Black" loading="lazy" src="assets/covers/stacked.jpg"/></a>
+<p class="cover-hook">The building records the credential, the floor, and the hour. It cannot name the person.</p>
+</div>
+</article>
+<article class="book-card" data-label="residuum universe" data-title="limited edition">
+<div class="cover-wrap">
+<a aria-label="Read about Limited Edition" href="books/limited-edition.html"><img alt="Limited Edition by Wesley F. Black" loading="lazy" src="assets/covers/limited-edition.jpg"/></a>
+<p class="cover-hook">Remy keeps searching because the next box might contain the reason.</p>
+</div>
+</article>
+<article class="book-card" data-label="residuum universe" data-title="mirador">
+<div class="cover-wrap">
+<a aria-label="Read about Mirador" href="books/mirador.html"><img alt="Mirador by Wesley F. Black" loading="lazy" src="assets/covers/mirador.jpg"/></a>
+<p class="cover-hook">The old man teaches survival so well that the boy learns how to hide from him.</p>
+</div>
+</article>
+<article class="book-card" data-label="residuum universe" data-title="marm">
+<div class="cover-wrap">
+<a aria-label="Read about MARM" href="books/marm.html"><img alt="MARM by Wesley F. Black" loading="lazy" src="assets/covers/marm.jpg"/></a>
+<p class="cover-hook">The machine was built to observe Mary. It learns to care for her instead.</p>
+</div>
+</article>
+</div>
+</div>
+</div>
+<div class="shelf" data-shelf="more">
+<div class="shelf-heading-row">
+<h3 class="shelf-title">More from Residuum Press</h3>
+<div class="shelf-nav" data-shelf-nav="more">
+<button aria-label="Scroll More from Residuum Press left" data-dir="-1" type="button">&#8592;</button>
+<button aria-label="Scroll More from Residuum Press right" data-dir="1" type="button">&#8594;</button>
+</div>
+</div>
+<div class="shelf-row" data-shelf-row="more">
+<div class="shelf-track" id="shelf-more">
+
+
+<article class="book-card" data-title="stratum">
+<div class="cover-wrap">
+<a aria-label="Read about Stratum" href="books/stratum.html"><img alt="Stratum by Wesley F. Black" loading="lazy" src="assets/covers/stratum.jpg"/></a>
+<p class="cover-hook">She was told to document the noise. The notebook begins recording the building instead.</p>
+</div>
+</article>
+
+<article class="book-card" data-title="workds">
+<div class="cover-wrap">
+<a aria-label="Read about WORKDS" href="books/workds.html"><img alt="WORKDS by Wesley F. Black" loading="lazy" src="assets/covers/workds.jpeg"/></a>
+<p class="cover-hook">Everyone receives the file. No one receives responsibility for understanding it.</p>
+</div>
+</article>
+
+<article class="book-card" data-title="snippet">
+<div class="cover-wrap">
+<a aria-label="Read about Snippet" href="books/snippet.html"><img alt="Snippet by Wesley F. Black" loading="lazy" src="assets/covers/snippet.jpg"/></a>
+<p class="cover-hook">Fragments become evidence. Evidence becomes ownership. The missing parts become the story.</p>
+</div>
+</article>
+<article class="book-card" data-title="blind spot">
+<div class="cover-wrap">
+<a aria-label="Read about Blind Spot" href="books/blind-spot.html"><img alt="Blind Spot by Wesley F. Black" loading="lazy" src="assets/covers/blind-spot.jpeg"/></a>
+<p class="cover-hook">The house can account for every room except the one that matters.</p>
+</div>
+</article>
+<article class="book-card" data-title="banana code">
+<div class="cover-wrap">
+<a aria-label="Read about Banana Code" href="books/banana-code.html"><img alt="Banana Code by Wesley F. Black" loading="lazy" src="assets/covers/banana-code.jpg"/></a>
+<p class="cover-hook">The product contains no banana. That does not stop the claim from spreading.</p>
+</div>
+</article>
+<article class="book-card" data-title="bitter">
+<div class="cover-wrap">
+<a aria-label="Read about Bitter" href="books/bitter.html"><img alt="Bitter by Wesley F. Black" loading="lazy" src="assets/covers/bitter.jpg"/></a>
+<p class="cover-hook">In a city where every system works, Grey is starving.</p>
+</div>
+</article>
+<article class="book-card" data-title="bias">
+<div class="cover-wrap">
+<a aria-label="Read about Bias" href="books/bias.html"><img alt="Bias by Wesley F. Black" loading="lazy" src="assets/covers/bias.jpg"/></a>
+<p class="cover-hook">The city has not lost three men. It has lost the ability to find them.</p>
+</div>
+</article>
+<article class="book-card" data-title="something else">
+<div class="cover-wrap">
+<a aria-label="Read about Something Else" href="books/something-else.html"><img alt="Something Else by Wesley F. Black" loading="lazy" src="assets/covers/something-else.jpg"/></a>
+<p class="cover-hook">Nathan goes to the Grand Canyon to disappear and finds other people doing the same thing badly.</p>
+</div>
+</article>
+</div>
+</div>
+</div>
 </section>
-<section class="section universe" id="universe">
-<div><p class="kicker">Connected works</p><h2>The Residuum Universe</h2></div>
+<section class="section universe full-bleed band-dark" id="universe">
+<div>
+<p class="kicker">Connected works</p>
+<h2>The Residuum Universe</h2>
+</div>
 <div class="universe-copy">
 <p>A public canon archive records the official reading order, the FREBT matrix, preservation notes, and the connected works of the Residuum universe.</p>
 <p class="reading-order">Bramble Field → False Door → Stacked → Limited Edition → Mirador → MARM</p>
 <a class="text-link" href="https://github.com/specimenHQ/residuum-universe-bible">Open the public universe bible →</a>
 </div>
 </section>
-<section class="section about" id="about">
+<section class="section about full-bleed band-taupe" id="about">
 <div class="about-card">
-<p class="kicker">About the author</p><p class="section-kicker">Featured author</p><h2>Wesley F. Black</h2>
-<p>Wesley F. Black writes restrained literary fiction about technology, bureaucracy, labor, housing, care, and the ordinary human consequences of systems that appear to be working correctly. Residuum Press is an independent press designed to publish additional authors and projects as its catalog grows.</p>
+<p class="kicker">About the author</p>
+<p class="section-kicker">Featured author</p><h2>Wesley F. Black</h2>
+<p>Wesley F. Black writes restrained literary fiction about technology, bureaucracy, labor, housing, care, and the ordinary human consequences of systems that appear to be working correctly. Residuum Press is designed to publish additional authors and projects as its catalog grows.</p>
 <a class="text-link" href="authors/wesley-f-black.html">Wesley F. Black author page →</a>
 </div>
 <div class="about-card submissions-card">
-<p class="kicker">Open submissions</p><h2>Submit to Residuum Press</h2>
+<p class="kicker">Open submissions</p>
+<h2>Submit to Residuum Press</h2>
 <p>Residuum Press is accepting literary fiction, speculative fiction, systems fiction, civic procedurals, and dystopian novellas from new and established writers.</p>
 <a class="text-link" href="submissions.html">Read the submission guidelines →</a>
 </div>
 <div class="about-card dark" id="archive">
-<p class="kicker">Permanent record</p><h2>Archive &amp; DOI</h2>
+<p class="kicker">Permanent record</p>
+<h2>Archive &amp; DOI</h2>
 <p>Selected editions, public canon files, and preservation records are archived through GitHub, Zenodo, and the Internet Archive.</p>
 <div class="stacked-links">
 <a href="https://github.com/specimenHQ/residuum-universe-bible">GitHub</a>
@@ -182,10 +303,15 @@
 </section>
 </main>
 <footer>
-<div class="brand footer-brand"><span class="brand-mark"><img alt="" aria-hidden="true" src="assets/rp-monogram-transparent-v2.png?v=exact-logo-20260720"/></span><span><strong>Residuum Press</strong></span></div>
+<div class="brand footer-brand">
+<span class="brand-mark"><img alt="" aria-hidden="true" src="assets/rp-monogram-transparent-v2.png?v=20260826k"/></span>
+<span><strong>Residuum Press</strong></span>
+</div>
 <p>© 2026 Residuum Press. All rights reserved. <a href="/legal.html">Legal &amp; Privacy</a></p>
+<p class="build-version">Build 2026-08-26.11</p>
 </footer>
-<script src="script.js?v=10"></script>
+<script src="script.js?v=20260924-random-shelf"></script>
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"01284ca441f64fa5a7f05253c4d547ac","r":1}' integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" type="module"></script>
 </body>
 </html>
 <!-- Residuum Press multi-author build v10 -->

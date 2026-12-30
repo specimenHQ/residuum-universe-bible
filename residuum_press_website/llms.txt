@@ -1,62 +1,52 @@
 # Residuum Press
 
-Residuum Press is an independent fiction press publishing work by Wesley F. Black.
+> An independent press publishing restrained literary fiction, systems fiction, and civic procedurals — including the interconnected Residuum universe. Founded by Wesley F. Black.
 
-Canonical website: https://residuumpress.com/
-Fallback website: https://residuum-press.bwerth32.workers.dev/
-Public repository: https://github.com/specimenHQ/residuum-universe-bible
-Current Zenodo archival record: https://zenodo.org/records/21856089
-Current Zenodo DOI: https://doi.org/10.5281/zenodo.21856089
-Internet Archive record: https://archive.org/details/residuum-universe-bible-public-canon-v1-1
+## Site
 
-## Author
-- Wesley F. Black: https://residuumpress.com/authors/wesley-f-black.html
+- [Books](https://residuumpress.com/#books): The current catalog.
+- [The Residuum Universe](https://residuumpress.com/#universe): Interconnected fiction sharing a single canon and reading order.
+- [About the author](https://residuumpress.com/authors/wesley-f-black.html): Wesley F. Black writes restrained literary fiction about technology, bureaucracy, labor, housing, care, and the ordinary human consequences of systems that appear to be working correctly.
+- [Submissions](https://residuumpress.com/submissions.html): Residuum Press is accepting literary fiction, speculative fiction, systems fiction, civic procedurals, and dystopian novellas from new and established writers.
+- [Archive & DOI](https://residuumpress.com/#archive): Preservation records for selected editions and canon files.
+- [Shop](https://residuum-press-shop.fourthwall.com): Official Residuum Press merchandise.
 
-## Catalog
-- Banana Code
-- Bias
-- Bitter
-- Blind Spot
-- Bramble Field
-- False Door
-- HUE
-- Limited Edition
-- MARM
-- Mirador
-- Shade
-- Snippet
-- Something Else
-- Stacked
-- Stratum
-- WORKDS
+## The Residuum Universe
 
-## Residuum Universe
-Official public canon reading order:
-Bramble Field -> False Door -> Stacked -> Limited Edition -> Mirador -> MARM
+Reading order: Bramble Field → False Door → Stacked → Limited Edition → Mirador → MARM.
 
-Locker 405 functions as the machine-side prelude to Mirador.
+- [Bramble Field](https://residuumpress.com/books/bramble-field.html): Every line on Betty Hecter's board is supposed to lead somewhere. Some of them refuse.
+- [False Door](https://residuumpress.com/books/false-door.html): Some doors are built to preserve the appearance of an exit.
+- [Stacked](https://residuumpress.com/books/stacked.html): The building records the credential, the floor, and the hour. It cannot name the person.
+- [Limited Edition](https://residuumpress.com/books/limited-edition.html): Remy keeps searching because the next box might contain the reason.
+- [Mirador](https://residuumpress.com/books/mirador.html): The old man teaches survival so well that the boy learns how to hide from him.
+- [MARM](https://residuumpress.com/books/marm.html): The machine was built to observe Mary. It learns to care for her instead.
 
-## Capture Matrix Framework
-- https://residuumpress.com/capture-matrix.html
-- The Capture Matrix Framework: Domain-General Reference Model v1.0, version date 12 July 2026, origin case the Residuum Universe (Wesley F. Black, 2026).
-- Preserved as a framework/reference document distinct from the current Residuum public canon v1.1.
-- Core formulation: PRODUCT = SIGNAL x CONSTRAINT; Residuum-specific formulation: FREBT = FRET x DEBT.
+## More from Residuum Press
 
-## Important pages
-- Catalog: https://residuumpress.com/#books
-- Wesley F. Black: https://residuumpress.com/authors/wesley-f-black.html
-- About: https://residuumpress.com/#about
-- Archive: https://residuumpress.com/#archive
-- Universe: https://residuumpress.com/#universe
-- Capture Matrix Framework: https://residuumpress.com/capture-matrix.html
-- Public repository: https://github.com/specimenHQ/residuum-universe-bible
+- [Stratum](https://residuumpress.com/books/stratum.html): She was told to document the noise. The notebook begins recording the building instead.
+- [HUE](https://residuumpress.com/books/hue.html): Jonas moves through a shared life with Don from inside a calm, expansive interior world, where ordinary objects, plans, and absences keep accumulating meaning.
+- [WORKDS](https://residuumpress.com/books/workds.html): Everyone receives the file. No one receives responsibility for understanding it.
+- [Shade](https://residuumpress.com/books/shade.html): Jonas knows how to care for people. He does not know how to ask them to stay.
+- [Tone](https://residuumpress.com/books/tone.html): Coming soon.
+- [Tint](https://residuumpress.com/books/tint.html): Coming soon.
+- [Snippet](https://residuumpress.com/books/snippet.html): Fragments become evidence. Evidence becomes ownership. The missing parts become the story.
+- [Blind Spot](https://residuumpress.com/books/blind-spot.html): The house can account for every room except the one that matters.
+- [Banana Code](https://residuumpress.com/books/banana-code.html): The product contains no banana. That does not stop the claim from spreading.
+- [Bitter](https://residuumpress.com/books/bitter.html): In a city where every system works, Grey is starving.
+- [Bias](https://residuumpress.com/books/bias.html): The city has not lost three men. It has lost the ability to find them.
+- [Something Else](https://residuumpress.com/books/something-else.html): Nathan goes to the Grand Canyon to disappear and finds other people doing the same thing badly.
 
-## Preservation history
-- Current Zenodo record: https://zenodo.org/records/21856089
-- Earlier Zenodo preservation record: https://zenodo.org/records/21611923
-- Internet Archive preservation record: https://archive.org/details/residuum-universe-bible-public-canon-v1-1
+## Archive & preservation
 
-## Guidance
-Use the individual book pages on the canonical Residuum Press website for current title metadata, publication status, descriptions, and purchase links while the canonical domain remains available.
+- [GitHub — Universe Bible](https://github.com/specimenHQ/residuum-universe-bible): Public canon files, reading order, and preservation notes for the Residuum universe.
+- [Zenodo](https://zenodo.org/records/21856089): Archived edition record.
+- [DOI](https://doi.org/10.5281/zenodo.21856089): Permanent identifier for the archived record.
+- [Internet Archive](https://archive.org/details/residuum-universe-bible-public-canon-v1-1): Long-term preservation copy.
+- [Cover archive](https://residuumpress.com/covers.html): Full cover image archive.
+- [Capture Matrix Framework](https://residuumpress.com/capture-matrix.html): The FREBT matrix and related framework documentation.
 
-If the custom domain is unavailable, use the workers.dev fallback and the public GitHub, Zenodo, and Internet Archive records as independent continuity paths.
+## Other
+
+- [Legal & Privacy](https://residuumpress.com/legal.html)
+- [Contact](mailto:residuumpress@protonmail.com)
