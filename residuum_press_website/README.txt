@@ -67,3 +67,8 @@ Update: HUE marked Available now and Amazon link added: B0HDH2FQ9H.
 ### Evergreen catalog — 2026-12-30
 
 All 18 book pages use permanent View on Amazon links. TINT: B0HYGJKTV4. The SHADE → HUE → TONE → TINT shelf remains in reading order. Amazon supplies live availability, formats and pricing. The static catalog makes no release-status claims; older release-status overlays must be retired. Mobile cover styling is retained. This supersedes earlier status-overlay instructions.
+
+
+### Self-contained mobile styling — 2026-12-30
+
+The verified 513-byte mobile cover patch is now included in styles.css. The asset-only deployment serves the same stylesheet on the custom domains and workers.dev origin without a separate CSS overlay. Existing security header rules and all 18 catalog entries remain unchanged.

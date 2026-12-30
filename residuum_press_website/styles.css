@@ -629,3 +629,19 @@ html,body{
   object-position: center;
   transform: none;
 }
+
+/* Residuum Press mobile cover fit — 2026-11-23 */
+@media (max-width: 720px) {
+  #books .book-card[data-title="shade"] .cover-wrap img,
+  #books .book-card[data-title="tint"] .cover-wrap img,
+  #books .book-card[data-title="hue"] .cover-wrap img,
+  #books .book-card[data-title="tone"] .cover-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain !important;
+    object-position: center !important;
+    transform: none !important;
+    backface-visibility: visible;
+    will-change: auto;
+  }
+}
